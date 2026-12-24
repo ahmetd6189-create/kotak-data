@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:51:13.161Z",
+  "updated": "2026-12-24T09:58:21.380Z",
   "leagues": {
     "superlig": {
       "ok": true,
@@ -13,7 +13,7 @@
       "teams": 0,
       "standings": 0,
       "afLeagueError": "{\"plan\":\"Free plans do not have access to this season, try from 2022 to 2024.\"}",
-      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-22 to 2026-12-24.\"}",
+      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-23 to 2026-12-25.\"}",
       "afMode": "date",
       "afMatches": 0,
       "afError": "{\"plan\":\"Free plans do not have access to this season, try from 2022 to 2024.\"}"
@@ -66,7 +66,7 @@
       "standings": 36
     }
   },
-  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261222-20261230&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261223-20261231&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
   "afRemaining": null,
   "apifootball": {
     "currentSeason": false,
