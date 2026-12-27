@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:42:14.519Z",
+  "updated": "2026-12-27T09:57:14.661Z",
   "leagues": {
     "superlig": {
       "ok": true,
@@ -13,24 +13,24 @@
       "teams": 0,
       "standings": 0,
       "afLeagueError": "{\"plan\":\"Free plans do not have access to this season, try from 2022 to 2024.\"}",
-      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-25 to 2026-12-27.\"}",
+      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-26 to 2026-12-28.\"}",
       "afMode": "date",
       "afMatches": 0,
       "afError": "{\"plan\":\"Free plans do not have access to this season, try from 2022 to 2024.\"}"
     },
     "premier": {
       "ok": true,
-      "matches": 28,
+      "matches": 30,
       "standings": 20
     },
     "laliga": {
       "ok": true,
-      "matches": 4,
+      "matches": 9,
       "standings": 20
     },
     "seriea": {
       "ok": true,
-      "matches": 5,
+      "matches": 10,
       "standings": 20
     },
     "bundesliga": {
@@ -41,7 +41,7 @@
     },
     "ligue1": {
       "ok": true,
-      "matches": 5,
+      "matches": 9,
       "standings": 18
     },
     "ucl": {
@@ -63,7 +63,7 @@
       "standings": 36
     }
   },
-  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261225-20270102&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261226-20270103&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
   "afRemaining": null,
   "apifootball": {
     "currentSeason": false,
