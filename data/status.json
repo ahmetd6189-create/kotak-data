@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:49:34.796Z",
+  "updated": "2027-01-01T10:49:44.501Z",
   "leagues": {
     "superlig": {
       "ok": true,
@@ -12,20 +12,20 @@
       "matches": 0,
       "teams": 0,
       "standings": 0,
-      "afLeagueError": "{\"plan\":\"Free plans do not have access to this season, try from 2022 to 2024.\"}",
-      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-30 to 2027-01-01.\"}",
+      "afLeagueError": "{\"access\":\"Your account is suspended, check on https://dashboard.api-football.com.\"}",
+      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-31 to 2027-01-02.\"}",
       "afMode": "date",
       "afMatches": 0,
-      "afError": "{\"plan\":\"Free plans do not have access to this season, try from 2022 to 2024.\"}"
+      "afError": "{\"access\":\"Your account is suspended, check on https://dashboard.api-football.com.\"}"
     },
     "premier": {
       "ok": true,
-      "matches": 27,
+      "matches": 20,
       "standings": 20
     },
     "laliga": {
       "ok": true,
-      "matches": 10,
+      "matches": 11,
       "standings": 20
     },
     "seriea": {
@@ -35,8 +35,7 @@
     },
     "bundesliga": {
       "ok": true,
-      "matches": 0,
-      "teams": 18,
+      "matches": 1,
       "standings": 18
     },
     "ligue1": {
@@ -63,8 +62,8 @@
       "standings": 36
     }
   },
-  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261230-20270107&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-  "afRemaining": null,
+  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261231-20270108&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+  "afRemaining": "99",
   "apifootball": {
     "currentSeason": false,
     "errors": {
