@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T21:12:42.711Z",
+  "updated": "2027-01-02T10:01:47.975Z",
   "leagues": {
     "superlig": {
       "ok": true,
@@ -13,7 +13,7 @@
       "teams": 0,
       "standings": 0,
       "afLeagueError": "{\"access\":\"Your account is suspended, check on https://dashboard.api-football.com.\"}",
-      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2026-12-31 to 2027-01-02.\"}",
+      "afDayError": "{\"plan\":\"Free plans do not have access to this date, try from 2027-01-01 to 2027-01-03.\"}",
       "afMode": "date",
       "afMatches": 0,
       "afError": "{\"access\":\"Your account is suspended, check on https://dashboard.api-football.com.\"}"
@@ -25,17 +25,17 @@
     },
     "laliga": {
       "ok": true,
-      "matches": 11,
+      "matches": 14,
       "standings": 20
     },
     "seriea": {
       "ok": true,
-      "matches": 20,
+      "matches": 23,
       "standings": 20
     },
     "bundesliga": {
       "ok": true,
-      "matches": 1,
+      "matches": 7,
       "standings": 18
     },
     "ligue1": {
@@ -62,7 +62,7 @@
       "standings": 36
     }
   },
-  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261231-20270108&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
+  "rangeError": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20270101-20270109&limit=300 :: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
   "afRemaining": "99",
   "apifootball": {
     "currentSeason": false,
